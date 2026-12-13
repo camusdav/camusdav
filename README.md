@@ -6,7 +6,7 @@
 
 - 🌱 I'm currently learning **Rust**
 
-- 💬 Ask me about **Python, AI and Git **
+- 💬 Ask me about **Python, AI and Git**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
