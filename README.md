@@ -2,9 +2,9 @@
 
 ### engineering student
 
-- 🔭 I'm currently working on **My degree work, an antivirus with artificial intelligence**
+- 🔭 I'm currently working on **Brainiac, a control panel that searches for vulnerabilities**
 
-- 🌱 I'm currently learning **Blender**
+- 🌱 I'm currently learning **Rust**
 
 - 💬 Ask me about **Python, AI and Git **
 
